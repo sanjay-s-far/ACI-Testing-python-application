@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Orders xmlns="http://example.com/orders/v1">
+  <Order>
+    <OrderId>ORD-1001</OrderId>
+    <CustomerName>Acme Corporation</CustomerName>
+    <ProductCode>PROD-A</ProductCode>
+    <Quantity>5</Quantity>
+    <Amount>149.95</Amount>
+    <Status>RECEIVED</Status>
+  </Order>
+  <Order>
+    <OrderId>ORD-1002</OrderId>
+    <CustomerName>Globex Inc</CustomerName>
+    <ProductCode>PROD-B</ProductCode>
+    <Quantity>2</Quantity>
+    <Amount>59.98</Amount>
+    <Status>RECEIVED</Status>
+  </Order>
+</Orders>

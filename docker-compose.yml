@@ -1,0 +1,81 @@
+version: "3.8"
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  db-scheduler-pubsub:
+    build: ./services/01-db-scheduler-pubsub
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DB_HOST: postgres
+      DB_NAME: scheduler_db
+      DB_USER: postgres
+      DB_PASSWORD: postgres
+      GCP_PROJECT_ID: ""
+      SCHEDULER_INTERVAL_MINUTES: 5
+
+  pubsub-xml-ibmmq:
+    build: ./services/02-pubsub-xml-ibmmq
+    ports:
+      - "5001:5001"
+    environment:
+      GCP_PROJECT_ID: ""
+      IBM_MQ_MOCK_MODE: "true"
+
+  order-api-pubsub:
+    build: ./services/03-order-api-pubsub
+    ports:
+      - "5002:5002"
+    environment:
+      GCP_PROJECT_ID: ""
+
+  controlm-re-status-updater:
+    build: ./services/04-controlm-re-status-updater
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DB_HOST: postgres
+      DB_NAME: controlm_db
+      DB_USER: postgres
+      DB_PASSWORD: postgres
+      TARGET_API_TOKEN: ""
+
+  procedure-scheduler-ibmmq:
+    build: ./services/05-procedure-scheduler-ibmmq
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DB_HOST: postgres
+      DB_NAME: procedure_db
+      DB_USER: postgres
+      DB_PASSWORD: postgres
+      IBM_MQ_MOCK_MODE: "true"
+      SCHEDULER_INTERVAL_MINUTES: 20
+
+  ftp-orders-oracle:
+    build: ./services/06-ftp-orders-oracle
+    ports:
+      - "5003:5003"
+    environment:
+      FTP_HOST: localhost
+      ORACLE_USER: ""
+
+volumes:
+  postgres_data:
