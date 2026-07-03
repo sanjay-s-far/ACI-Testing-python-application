@@ -1,0 +1,167 @@
+{
+  "schemaVersion": "1.0",
+  "kind": "aci.repository.index",
+  "repository": "sanjay-s-far/ACI-Testing-python-application",
+  "scannedCommit": "main",
+  "generatedAt": "2026-07-03T03:04:22.324713+00:00",
+  "projects": [
+    {
+      "name": "services/02-pubsub-xml-ibmmq",
+      "path": "services/02-pubsub-xml-ibmmq",
+      "language": "docker",
+      "archPath": "services/02-pubsub-xml-ibmmq/arch",
+      "metrics": {
+        "modules": 6,
+        "classes": 3,
+        "apiEndpoints": 0
+      }
+    },
+    {
+      "name": "services/03-order-api-pubsub",
+      "path": "services/03-order-api-pubsub",
+      "language": "docker",
+      "archPath": "services/03-order-api-pubsub/arch",
+      "metrics": {
+        "modules": 6,
+        "classes": 4,
+        "apiEndpoints": 0
+      }
+    },
+    {
+      "name": "services/05-procedure-scheduler-ibmmq",
+      "path": "services/05-procedure-scheduler-ibmmq",
+      "language": "docker",
+      "archPath": "services/05-procedure-scheduler-ibmmq/arch",
+      "metrics": {
+        "modules": 17,
+        "classes": 5,
+        "apiEndpoints": 0
+      }
+    },
+    {
+      "name": "services/01-db-scheduler-pubsub",
+      "path": "services/01-db-scheduler-pubsub",
+      "language": "docker",
+      "archPath": "services/01-db-scheduler-pubsub/arch",
+      "metrics": {
+        "modules": 17,
+        "classes": 5,
+        "apiEndpoints": 0
+      }
+    },
+    {
+      "name": "services/04-controlm-re-status-updater",
+      "path": "services/04-controlm-re-status-updater",
+      "language": "docker",
+      "archPath": "services/04-controlm-re-status-updater/arch",
+      "metrics": {
+        "modules": 16,
+        "classes": 5,
+        "apiEndpoints": 0
+      }
+    },
+    {
+      "name": "services/06-ftp-orders-oracle",
+      "path": "services/06-ftp-orders-oracle",
+      "language": "docker",
+      "archPath": "services/06-ftp-orders-oracle/arch",
+      "metrics": {
+        "modules": 8,
+        "classes": 4,
+        "apiEndpoints": 0
+      }
+    },
+    {
+      "name": ".",
+      "path": ".",
+      "language": "docker",
+      "archPath": "arch",
+      "metrics": {
+        "modules": 0,
+        "classes": 0,
+        "apiEndpoints": 0
+      }
+    }
+  ],
+  "stats": {
+    "filesProcessed": 70,
+    "methodsParsed": 58,
+    "astNodes": 355
+  },
+  "languages": [
+    "python",
+    "sql"
+  ],
+  "agents": {
+    "ast": {
+      "status": "completed",
+      "valid": true,
+      "error": "",
+      "durationMs": 138,
+      "artifactPath": ""
+    },
+    "rest": {
+      "status": "completed",
+      "valid": true,
+      "error": "",
+      "durationMs": 84,
+      "artifactPath": ""
+    },
+    "database": {
+      "status": "completed",
+      "valid": true,
+      "error": "",
+      "durationMs": 524,
+      "artifactPath": ""
+    },
+    "messaging": {
+      "status": "completed",
+      "valid": true,
+      "error": "",
+      "durationMs": 612,
+      "artifactPath": ""
+    },
+    "configuration": {
+      "status": "completed",
+      "valid": true,
+      "error": "",
+      "durationMs": 326,
+      "artifactPath": ""
+    },
+    "llm_summary": {
+      "status": "completed",
+      "valid": true,
+      "error": "",
+      "durationMs": 179,
+      "artifactPath": ""
+    },
+    "knowledge": {
+      "status": "completed",
+      "valid": true,
+      "error": "",
+      "durationMs": 210,
+      "artifactPath": "knowledge.json"
+    },
+    "architecture": {
+      "status": "completed",
+      "valid": true,
+      "error": "",
+      "durationMs": 7478,
+      "artifactPath": "architecture.md"
+    },
+    "dependency": {
+      "status": "completed",
+      "valid": true,
+      "error": "",
+      "durationMs": 189,
+      "artifactPath": "dependencies.json"
+    },
+    "repository": {
+      "status": "completed",
+      "valid": true,
+      "error": "",
+      "durationMs": 93,
+      "artifactPath": "repository.json"
+    }
+  }
+}}
