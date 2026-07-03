@@ -1,0 +1,1953 @@
+{
+  "schemaVersion": "1.0",
+  "kind": "aci.project.dependencies",
+  "repository": "sanjay-s-far/ACI-Testing-python-application",
+  "scannedCommit": "main",
+  "generatedAt": "2026-07-03T04:11:32.483655+00:00",
+  "project": {
+    "name": "services/03-order-api-pubsub",
+    "path": "services/03-order-api-pubsub",
+    "language": "docker",
+    "marker": "Dockerfile"
+  },
+  "declared": [
+    "Flask>=3.0.0",
+    "google-cloud-pubsub>=2.18.0",
+    "gunicorn>=21.2.0",
+    "marshmallow>=3.20.0",
+    "python-dotenv>=1.0.0"
+  ],
+  "imports": [
+    "apscheduler",
+    "apscheduler.schedulers.background",
+    "apscheduler.schedulers.blocking",
+    "config",
+    "django",
+    "django.apps",
+    "django.conf",
+    "django.core.management.base",
+    "django.core.wsgi",
+    "django.db",
+    "django.urls",
+    "django.utils",
+    "dotenv",
+    "flask",
+    "fnmatch",
+    "ftplib",
+    "google",
+    "google.cloud",
+    "io",
+    "json",
+    "logging",
+    "lxml",
+    "marshmallow",
+    "oracledb",
+    "os",
+    "pathlib",
+    "proc_scheduler",
+    "proc_scheduler.services.ibmmq_publisher",
+    "proc_scheduler.services.procedure_job",
+    "requests",
+    "scheduler",
+    "scheduler.models",
+    "scheduler.services.pubsub_publisher",
+    "scheduler.services.scheduler_job",
+    "scheduler.services.xml_builder",
+    "schemas",
+    "schemas.order_schema",
+    "services",
+    "services.ftp_client",
+    "services.ibmmq_publisher",
+    "services.oracle_repository",
+    "services.processor",
+    "services.pubsub_consumer",
+    "services.pubsub_publisher",
+    "services.xml_parser",
+    "services.xml_validator",
+    "signal",
+    "status_updater",
+    "status_updater.models",
+    "status_updater.services.api_client",
+    "status_updater.services.processor",
+    "sys",
+    "threading"
+  ],
+  "graph": {
+    "nodes": [
+      {
+        "id": "services/02-pubsub-xml-ibmmq/config.py",
+        "label": "services/02-pubsub-xml-ibmmq/config.py",
+        "type": "module"
+      },
+      {
+        "id": "logging",
+        "label": "logging",
+        "type": "dependency"
+      },
+      {
+        "id": "os",
+        "label": "os",
+        "type": "dependency"
+      },
+      {
+        "id": "dotenv",
+        "label": "dotenv",
+        "type": "dependency"
+      },
+      {
+        "id": "services/02-pubsub-xml-ibmmq/app.py",
+        "label": "services/02-pubsub-xml-ibmmq/app.py",
+        "type": "module"
+      },
+      {
+        "id": "threading",
+        "label": "threading",
+        "type": "dependency"
+      },
+      {
+        "id": "flask",
+        "label": "flask",
+        "type": "dependency"
+      },
+      {
+        "id": "config",
+        "label": "config",
+        "type": "dependency"
+      },
+      {
+        "id": "services.pubsub_consumer",
+        "label": "services.pubsub_consumer",
+        "type": "dependency"
+      },
+      {
+        "id": "services",
+        "label": "services",
+        "type": "dependency"
+      },
+      {
+        "id": "services/03-order-api-pubsub/config.py",
+        "label": "services/03-order-api-pubsub/config.py",
+        "type": "module"
+      },
+      {
+        "id": "services/03-order-api-pubsub/app.py",
+        "label": "services/03-order-api-pubsub/app.py",
+        "type": "module"
+      },
+      {
+        "id": "marshmallow",
+        "label": "marshmallow",
+        "type": "dependency"
+      },
+      {
+        "id": "schemas.order_schema",
+        "label": "schemas.order_schema",
+        "type": "dependency"
+      },
+      {
+        "id": "services.pubsub_publisher",
+        "label": "services.pubsub_publisher",
+        "type": "dependency"
+      },
+      {
+        "id": "schemas",
+        "label": "schemas",
+        "type": "dependency"
+      },
+      {
+        "id": "services/05-procedure-scheduler-ibmmq/manage.py",
+        "label": "services/05-procedure-scheduler-ibmmq/manage.py",
+        "type": "module"
+      },
+      {
+        "id": "sys",
+        "label": "sys",
+        "type": "dependency"
+      },
+      {
+        "id": "services/01-db-scheduler-pubsub/manage.py",
+        "label": "services/01-db-scheduler-pubsub/manage.py",
+        "type": "module"
+      },
+      {
+        "id": "services/04-controlm-re-status-updater/manage.py",
+        "label": "services/04-controlm-re-status-updater/manage.py",
+        "type": "module"
+      },
+      {
+        "id": "services/06-ftp-orders-oracle/config.py",
+        "label": "services/06-ftp-orders-oracle/config.py",
+        "type": "module"
+      },
+      {
+        "id": "services/06-ftp-orders-oracle/app.py",
+        "label": "services/06-ftp-orders-oracle/app.py",
+        "type": "module"
+      },
+      {
+        "id": "signal",
+        "label": "signal",
+        "type": "dependency"
+      },
+      {
+        "id": "apscheduler.schedulers.background",
+        "label": "apscheduler.schedulers.background",
+        "type": "dependency"
+      },
+      {
+        "id": "services.processor",
+        "label": "services.processor",
+        "type": "dependency"
+      },
+      {
+        "id": "apscheduler",
+        "label": "apscheduler",
+        "type": "dependency"
+      },
+      {
+        "id": "services/02-pubsub-xml-ibmmq/services/ibmmq_publisher.py",
+        "label": "services/02-pubsub-xml-ibmmq/services/ibmmq_publisher.py",
+        "type": "module"
+      },
+      {
+        "id": "services/02-pubsub-xml-ibmmq/services/pubsub_consumer.py",
+        "label": "services/02-pubsub-xml-ibmmq/services/pubsub_consumer.py",
+        "type": "module"
+      },
+      {
+        "id": "google.cloud",
+        "label": "google.cloud",
+        "type": "dependency"
+      },
+      {
+        "id": "services.ibmmq_publisher",
+        "label": "services.ibmmq_publisher",
+        "type": "dependency"
+      },
+      {
+        "id": "services.xml_validator",
+        "label": "services.xml_validator",
+        "type": "dependency"
+      },
+      {
+        "id": "google",
+        "label": "google",
+        "type": "dependency"
+      },
+      {
+        "id": "services/02-pubsub-xml-ibmmq/services/__init__.py",
+        "label": "services/02-pubsub-xml-ibmmq/services/__init__.py",
+        "type": "module"
+      },
+      {
+        "id": "services/02-pubsub-xml-ibmmq/services/xml_validator.py",
+        "label": "services/02-pubsub-xml-ibmmq/services/xml_validator.py",
+        "type": "module"
+      },
+      {
+        "id": "lxml",
+        "label": "lxml",
+        "type": "dependency"
+      },
+      {
+        "id": "services/03-order-api-pubsub/services/__init__.py",
+        "label": "services/03-order-api-pubsub/services/__init__.py",
+        "type": "module"
+      },
+      {
+        "id": "services/03-order-api-pubsub/services/pubsub_publisher.py",
+        "label": "services/03-order-api-pubsub/services/pubsub_publisher.py",
+        "type": "module"
+      },
+      {
+        "id": "json",
+        "label": "json",
+        "type": "dependency"
+      },
+      {
+        "id": "services/03-order-api-pubsub/schemas/__init__.py",
+        "label": "services/03-order-api-pubsub/schemas/__init__.py",
+        "type": "module"
+      },
+      {
+        "id": "services/03-order-api-pubsub/schemas/order_schema.py",
+        "label": "services/03-order-api-pubsub/schemas/order_schema.py",
+        "type": "module"
+      },
+      {
+        "id": "services/05-procedure-scheduler-ibmmq/proc_scheduler/models.py",
+        "label": "services/05-procedure-scheduler-ibmmq/proc_scheduler/models.py",
+        "type": "module"
+      },
+      {
+        "id": "django.db",
+        "label": "django.db",
+        "type": "dependency"
+      },
+      {
+        "id": "django",
+        "label": "django",
+        "type": "dependency"
+      },
+      {
+        "id": "services/05-procedure-scheduler-ibmmq/proc_scheduler/__init__.py",
+        "label": "services/05-procedure-scheduler-ibmmq/proc_scheduler/__init__.py",
+        "type": "module"
+      },
+      {
+        "id": "services/05-procedure-scheduler-ibmmq/proc_scheduler/apps.py",
+        "label": "services/05-procedure-scheduler-ibmmq/proc_scheduler/apps.py",
+        "type": "module"
+      },
+      {
+        "id": "django.apps",
+        "label": "django.apps",
+        "type": "dependency"
+      },
+      {
+        "id": "services/05-procedure-scheduler-ibmmq/sql/sp_process_pending_orders.sql",
+        "label": "services/05-procedure-scheduler-ibmmq/sql/sp_process_pending_orders.sql",
+        "type": "module"
+      },
+      {
+        "id": "services/05-procedure-scheduler-ibmmq/config/urls.py",
+        "label": "services/05-procedure-scheduler-ibmmq/config/urls.py",
+        "type": "module"
+      },
+      {
+        "id": "django.urls",
+        "label": "django.urls",
+        "type": "dependency"
+      },
+      {
+        "id": "services/05-procedure-scheduler-ibmmq/config/__init__.py",
+        "label": "services/05-procedure-scheduler-ibmmq/config/__init__.py",
+        "type": "module"
+      },
+      {
+        "id": "services/05-procedure-scheduler-ibmmq/config/wsgi.py",
+        "label": "services/05-procedure-scheduler-ibmmq/config/wsgi.py",
+        "type": "module"
+      },
+      {
+        "id": "django.core.wsgi",
+        "label": "django.core.wsgi",
+        "type": "dependency"
+      },
+      {
+        "id": "services/05-procedure-scheduler-ibmmq/config/settings.py",
+        "label": "services/05-procedure-scheduler-ibmmq/config/settings.py",
+        "type": "module"
+      },
+      {
+        "id": "pathlib",
+        "label": "pathlib",
+        "type": "dependency"
+      },
+      {
+        "id": "services/05-procedure-scheduler-ibmmq/proc_scheduler/management/__init__.py",
+        "label": "services/05-procedure-scheduler-ibmmq/proc_scheduler/management/__init__.py",
+        "type": "module"
+      },
+      {
+        "id": "services/05-procedure-scheduler-ibmmq/proc_scheduler/migrations/__init__.py",
+        "label": "services/05-procedure-scheduler-ibmmq/proc_scheduler/migrations/__init__.py",
+        "type": "module"
+      },
+      {
+        "id": "services/05-procedure-scheduler-ibmmq/proc_scheduler/migrations/0001_initial.py",
+        "label": "services/05-procedure-scheduler-ibmmq/proc_scheduler/migrations/0001_initial.py",
+        "type": "module"
+      },
+      {
+        "id": "services/05-procedure-scheduler-ibmmq/proc_scheduler/services/ibmmq_publisher.py",
+        "label": "services/05-procedure-scheduler-ibmmq/proc_scheduler/services/ibmmq_publisher.py",
+        "type": "module"
+      },
+      {
+        "id": "django.conf",
+        "label": "django.conf",
+        "type": "dependency"
+      },
+      {
+        "id": "services/05-procedure-scheduler-ibmmq/proc_scheduler/services/__init__.py",
+        "label": "services/05-procedure-scheduler-ibmmq/proc_scheduler/services/__init__.py",
+        "type": "module"
+      },
+      {
+        "id": "services/05-procedure-scheduler-ibmmq/proc_scheduler/services/procedure_job.py",
+        "label": "services/05-procedure-scheduler-ibmmq/proc_scheduler/services/procedure_job.py",
+        "type": "module"
+      },
+      {
+        "id": "proc_scheduler.services.ibmmq_publisher",
+        "label": "proc_scheduler.services.ibmmq_publisher",
+        "type": "dependency"
+      },
+      {
+        "id": "proc_scheduler",
+        "label": "proc_scheduler",
+        "type": "dependency"
+      },
+      {
+        "id": "services/05-procedure-scheduler-ibmmq/proc_scheduler/management/commands/__init__.py",
+        "label": "services/05-procedure-scheduler-ibmmq/proc_scheduler/management/commands/__init__.py",
+        "type": "module"
+      },
+      {
+        "id": "services/05-procedure-scheduler-ibmmq/proc_scheduler/management/commands/run_procedure_scheduler.py",
+        "label": "services/05-procedure-scheduler-ibmmq/proc_scheduler/management/commands/run_procedure_scheduler.py",
+        "type": "module"
+      },
+      {
+        "id": "apscheduler.schedulers.blocking",
+        "label": "apscheduler.schedulers.blocking",
+        "type": "dependency"
+      },
+      {
+        "id": "django.core.management.base",
+        "label": "django.core.management.base",
+        "type": "dependency"
+      },
+      {
+        "id": "proc_scheduler.services.procedure_job",
+        "label": "proc_scheduler.services.procedure_job",
+        "type": "dependency"
+      },
+      {
+        "id": "services/01-db-scheduler-pubsub/scheduler/models.py",
+        "label": "services/01-db-scheduler-pubsub/scheduler/models.py",
+        "type": "module"
+      },
+      {
+        "id": "services/01-db-scheduler-pubsub/scheduler/__init__.py",
+        "label": "services/01-db-scheduler-pubsub/scheduler/__init__.py",
+        "type": "module"
+      },
+      {
+        "id": "services/01-db-scheduler-pubsub/scheduler/apps.py",
+        "label": "services/01-db-scheduler-pubsub/scheduler/apps.py",
+        "type": "module"
+      },
+      {
+        "id": "services/01-db-scheduler-pubsub/config/urls.py",
+        "label": "services/01-db-scheduler-pubsub/config/urls.py",
+        "type": "module"
+      },
+      {
+        "id": "services/01-db-scheduler-pubsub/config/__init__.py",
+        "label": "services/01-db-scheduler-pubsub/config/__init__.py",
+        "type": "module"
+      },
+      {
+        "id": "services/01-db-scheduler-pubsub/config/wsgi.py",
+        "label": "services/01-db-scheduler-pubsub/config/wsgi.py",
+        "type": "module"
+      },
+      {
+        "id": "services/01-db-scheduler-pubsub/config/settings.py",
+        "label": "services/01-db-scheduler-pubsub/config/settings.py",
+        "type": "module"
+      },
+      {
+        "id": "services/01-db-scheduler-pubsub/scheduler/management/__init__.py",
+        "label": "services/01-db-scheduler-pubsub/scheduler/management/__init__.py",
+        "type": "module"
+      },
+      {
+        "id": "services/01-db-scheduler-pubsub/scheduler/migrations/__init__.py",
+        "label": "services/01-db-scheduler-pubsub/scheduler/migrations/__init__.py",
+        "type": "module"
+      },
+      {
+        "id": "services/01-db-scheduler-pubsub/scheduler/migrations/0001_initial.py",
+        "label": "services/01-db-scheduler-pubsub/scheduler/migrations/0001_initial.py",
+        "type": "module"
+      },
+      {
+        "id": "services/01-db-scheduler-pubsub/scheduler/services/xml_builder.py",
+        "label": "services/01-db-scheduler-pubsub/scheduler/services/xml_builder.py",
+        "type": "module"
+      },
+      {
+        "id": "services/01-db-scheduler-pubsub/scheduler/services/__init__.py",
+        "label": "services/01-db-scheduler-pubsub/scheduler/services/__init__.py",
+        "type": "module"
+      },
+      {
+        "id": "services/01-db-scheduler-pubsub/scheduler/services/pubsub_publisher.py",
+        "label": "services/01-db-scheduler-pubsub/scheduler/services/pubsub_publisher.py",
+        "type": "module"
+      },
+      {
+        "id": "services/01-db-scheduler-pubsub/scheduler/services/scheduler_job.py",
+        "label": "services/01-db-scheduler-pubsub/scheduler/services/scheduler_job.py",
+        "type": "module"
+      },
+      {
+        "id": "scheduler.models",
+        "label": "scheduler.models",
+        "type": "dependency"
+      },
+      {
+        "id": "scheduler.services.pubsub_publisher",
+        "label": "scheduler.services.pubsub_publisher",
+        "type": "dependency"
+      },
+      {
+        "id": "scheduler.services.xml_builder",
+        "label": "scheduler.services.xml_builder",
+        "type": "dependency"
+      },
+      {
+        "id": "scheduler",
+        "label": "scheduler",
+        "type": "dependency"
+      },
+      {
+        "id": "services/01-db-scheduler-pubsub/scheduler/management/commands/__init__.py",
+        "label": "services/01-db-scheduler-pubsub/scheduler/management/commands/__init__.py",
+        "type": "module"
+      },
+      {
+        "id": "services/01-db-scheduler-pubsub/scheduler/management/commands/run_scheduler.py",
+        "label": "services/01-db-scheduler-pubsub/scheduler/management/commands/run_scheduler.py",
+        "type": "module"
+      },
+      {
+        "id": "scheduler.services.scheduler_job",
+        "label": "scheduler.services.scheduler_job",
+        "type": "dependency"
+      },
+      {
+        "id": "services/04-controlm-re-status-updater/status_updater/models.py",
+        "label": "services/04-controlm-re-status-updater/status_updater/models.py",
+        "type": "module"
+      },
+      {
+        "id": "services/04-controlm-re-status-updater/status_updater/__init__.py",
+        "label": "services/04-controlm-re-status-updater/status_updater/__init__.py",
+        "type": "module"
+      },
+      {
+        "id": "services/04-controlm-re-status-updater/status_updater/apps.py",
+        "label": "services/04-controlm-re-status-updater/status_updater/apps.py",
+        "type": "module"
+      },
+      {
+        "id": "services/04-controlm-re-status-updater/config/urls.py",
+        "label": "services/04-controlm-re-status-updater/config/urls.py",
+        "type": "module"
+      },
+      {
+        "id": "services/04-controlm-re-status-updater/config/__init__.py",
+        "label": "services/04-controlm-re-status-updater/config/__init__.py",
+        "type": "module"
+      },
+      {
+        "id": "services/04-controlm-re-status-updater/config/wsgi.py",
+        "label": "services/04-controlm-re-status-updater/config/wsgi.py",
+        "type": "module"
+      },
+      {
+        "id": "services/04-controlm-re-status-updater/config/settings.py",
+        "label": "services/04-controlm-re-status-updater/config/settings.py",
+        "type": "module"
+      },
+      {
+        "id": "services/04-controlm-re-status-updater/status_updater/management/__init__.py",
+        "label": "services/04-controlm-re-status-updater/status_updater/management/__init__.py",
+        "type": "module"
+      },
+      {
+        "id": "services/04-controlm-re-status-updater/status_updater/migrations/__init__.py",
+        "label": "services/04-controlm-re-status-updater/status_updater/migrations/__init__.py",
+        "type": "module"
+      },
+      {
+        "id": "services/04-controlm-re-status-updater/status_updater/migrations/0001_initial.py",
+        "label": "services/04-controlm-re-status-updater/status_updater/migrations/0001_initial.py",
+        "type": "module"
+      },
+      {
+        "id": "services/04-controlm-re-status-updater/status_updater/services/api_client.py",
+        "label": "services/04-controlm-re-status-updater/status_updater/services/api_client.py",
+        "type": "module"
+      },
+      {
+        "id": "requests",
+        "label": "requests",
+        "type": "dependency"
+      },
+      {
+        "id": "services/04-controlm-re-status-updater/status_updater/services/__init__.py",
+        "label": "services/04-controlm-re-status-updater/status_updater/services/__init__.py",
+        "type": "module"
+      },
+      {
+        "id": "services/04-controlm-re-status-updater/status_updater/services/processor.py",
+        "label": "services/04-controlm-re-status-updater/status_updater/services/processor.py",
+        "type": "module"
+      },
+      {
+        "id": "django.utils",
+        "label": "django.utils",
+        "type": "dependency"
+      },
+      {
+        "id": "status_updater.models",
+        "label": "status_updater.models",
+        "type": "dependency"
+      },
+      {
+        "id": "status_updater.services.api_client",
+        "label": "status_updater.services.api_client",
+        "type": "dependency"
+      },
+      {
+        "id": "status_updater",
+        "label": "status_updater",
+        "type": "dependency"
+      },
+      {
+        "id": "services/04-controlm-re-status-updater/status_updater/management/commands/process_re_status.py",
+        "label": "services/04-controlm-re-status-updater/status_updater/management/commands/process_re_status.py",
+        "type": "module"
+      },
+      {
+        "id": "status_updater.services.processor",
+        "label": "status_updater.services.processor",
+        "type": "dependency"
+      },
+      {
+        "id": "services/04-controlm-re-status-updater/status_updater/management/commands/__init__.py",
+        "label": "services/04-controlm-re-status-updater/status_updater/management/commands/__init__.py",
+        "type": "module"
+      },
+      {
+        "id": "services/06-ftp-orders-oracle/sql/create_orders_table.sql",
+        "label": "services/06-ftp-orders-oracle/sql/create_orders_table.sql",
+        "type": "module"
+      },
+      {
+        "id": "services/06-ftp-orders-oracle/services/ftp_client.py",
+        "label": "services/06-ftp-orders-oracle/services/ftp_client.py",
+        "type": "module"
+      },
+      {
+        "id": "fnmatch",
+        "label": "fnmatch",
+        "type": "dependency"
+      },
+      {
+        "id": "io",
+        "label": "io",
+        "type": "dependency"
+      },
+      {
+        "id": "ftplib",
+        "label": "ftplib",
+        "type": "dependency"
+      },
+      {
+        "id": "services/06-ftp-orders-oracle/services/xml_parser.py",
+        "label": "services/06-ftp-orders-oracle/services/xml_parser.py",
+        "type": "module"
+      },
+      {
+        "id": "services/06-ftp-orders-oracle/services/oracle_repository.py",
+        "label": "services/06-ftp-orders-oracle/services/oracle_repository.py",
+        "type": "module"
+      },
+      {
+        "id": "oracledb",
+        "label": "oracledb",
+        "type": "dependency"
+      },
+      {
+        "id": "services/06-ftp-orders-oracle/services/__init__.py",
+        "label": "services/06-ftp-orders-oracle/services/__init__.py",
+        "type": "module"
+      },
+      {
+        "id": "services/06-ftp-orders-oracle/services/processor.py",
+        "label": "services/06-ftp-orders-oracle/services/processor.py",
+        "type": "module"
+      },
+      {
+        "id": "services.ftp_client",
+        "label": "services.ftp_client",
+        "type": "dependency"
+      },
+      {
+        "id": "services.oracle_repository",
+        "label": "services.oracle_repository",
+        "type": "dependency"
+      },
+      {
+        "id": "services.xml_parser",
+        "label": "services.xml_parser",
+        "type": "dependency"
+      }
+    ],
+    "edges": [
+      {
+        "source": "services/02-pubsub-xml-ibmmq/config.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/config.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/config.py",
+        "target": "dotenv",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/config.py",
+        "target": "dotenv",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/config.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/config.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/app.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/app.py",
+        "target": "threading",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/app.py",
+        "target": "flask",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/app.py",
+        "target": "config",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/app.py",
+        "target": "services.pubsub_consumer",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/app.py",
+        "target": "config",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/app.py",
+        "target": "flask",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/app.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/app.py",
+        "target": "services",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/app.py",
+        "target": "threading",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/config.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/config.py",
+        "target": "dotenv",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/config.py",
+        "target": "dotenv",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/config.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/app.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/app.py",
+        "target": "flask",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/app.py",
+        "target": "marshmallow",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/app.py",
+        "target": "config",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/app.py",
+        "target": "schemas.order_schema",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/app.py",
+        "target": "services.pubsub_publisher",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/app.py",
+        "target": "config",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/app.py",
+        "target": "flask",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/app.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/app.py",
+        "target": "marshmallow",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/app.py",
+        "target": "schemas",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/app.py",
+        "target": "services",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/manage.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/manage.py",
+        "target": "sys",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/manage.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/manage.py",
+        "target": "sys",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/manage.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/manage.py",
+        "target": "sys",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/manage.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/manage.py",
+        "target": "sys",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/manage.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/manage.py",
+        "target": "sys",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/manage.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/manage.py",
+        "target": "sys",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/config.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/config.py",
+        "target": "dotenv",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/config.py",
+        "target": "dotenv",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/config.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/app.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/app.py",
+        "target": "signal",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/app.py",
+        "target": "sys",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/app.py",
+        "target": "threading",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/app.py",
+        "target": "apscheduler.schedulers.background",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/app.py",
+        "target": "flask",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/app.py",
+        "target": "config",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/app.py",
+        "target": "services.processor",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/app.py",
+        "target": "apscheduler",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/app.py",
+        "target": "config",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/app.py",
+        "target": "flask",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/app.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/app.py",
+        "target": "services",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/app.py",
+        "target": "signal",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/app.py",
+        "target": "sys",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/app.py",
+        "target": "threading",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/services/ibmmq_publisher.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/services/ibmmq_publisher.py",
+        "target": "config",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/services/ibmmq_publisher.py",
+        "target": "config",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/services/ibmmq_publisher.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/services/pubsub_consumer.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/services/pubsub_consumer.py",
+        "target": "google.cloud",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/services/pubsub_consumer.py",
+        "target": "config",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/services/pubsub_consumer.py",
+        "target": "services.ibmmq_publisher",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/services/pubsub_consumer.py",
+        "target": "services.xml_validator",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/services/pubsub_consumer.py",
+        "target": "config",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/services/pubsub_consumer.py",
+        "target": "google",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/services/pubsub_consumer.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/services/pubsub_consumer.py",
+        "target": "services",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/services/xml_validator.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/services/xml_validator.py",
+        "target": "lxml",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/services/xml_validator.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/02-pubsub-xml-ibmmq/services/xml_validator.py",
+        "target": "lxml",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/services/pubsub_publisher.py",
+        "target": "json",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/services/pubsub_publisher.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/services/pubsub_publisher.py",
+        "target": "google.cloud",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/services/pubsub_publisher.py",
+        "target": "config",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/services/pubsub_publisher.py",
+        "target": "config",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/services/pubsub_publisher.py",
+        "target": "google",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/services/pubsub_publisher.py",
+        "target": "json",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/services/pubsub_publisher.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/schemas/order_schema.py",
+        "target": "marshmallow",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/03-order-api-pubsub/schemas/order_schema.py",
+        "target": "marshmallow",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/models.py",
+        "target": "django.db",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/models.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/apps.py",
+        "target": "django.apps",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/apps.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/config/urls.py",
+        "target": "django.urls",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/config/urls.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/config/wsgi.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/config/wsgi.py",
+        "target": "django.core.wsgi",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/config/wsgi.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/config/wsgi.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/config/settings.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/config/settings.py",
+        "target": "pathlib",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/config/settings.py",
+        "target": "dotenv",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/config/settings.py",
+        "target": "dotenv",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/config/settings.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/config/settings.py",
+        "target": "pathlib",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/migrations/0001_initial.py",
+        "target": "django.db",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/migrations/0001_initial.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/services/ibmmq_publisher.py",
+        "target": "json",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/services/ibmmq_publisher.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/services/ibmmq_publisher.py",
+        "target": "django.conf",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/services/ibmmq_publisher.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/services/ibmmq_publisher.py",
+        "target": "json",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/services/ibmmq_publisher.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/services/procedure_job.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/services/procedure_job.py",
+        "target": "django.conf",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/services/procedure_job.py",
+        "target": "django.db",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/services/procedure_job.py",
+        "target": "proc_scheduler.services.ibmmq_publisher",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/services/procedure_job.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/services/procedure_job.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/services/procedure_job.py",
+        "target": "proc_scheduler",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/management/commands/run_procedure_scheduler.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/management/commands/run_procedure_scheduler.py",
+        "target": "signal",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/management/commands/run_procedure_scheduler.py",
+        "target": "sys",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/management/commands/run_procedure_scheduler.py",
+        "target": "apscheduler.schedulers.blocking",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/management/commands/run_procedure_scheduler.py",
+        "target": "django.conf",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/management/commands/run_procedure_scheduler.py",
+        "target": "django.core.management.base",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/management/commands/run_procedure_scheduler.py",
+        "target": "proc_scheduler.services.procedure_job",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/management/commands/run_procedure_scheduler.py",
+        "target": "apscheduler",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/management/commands/run_procedure_scheduler.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/management/commands/run_procedure_scheduler.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/management/commands/run_procedure_scheduler.py",
+        "target": "proc_scheduler",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/management/commands/run_procedure_scheduler.py",
+        "target": "signal",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/05-procedure-scheduler-ibmmq/proc_scheduler/management/commands/run_procedure_scheduler.py",
+        "target": "sys",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/models.py",
+        "target": "django.db",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/models.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/apps.py",
+        "target": "django.apps",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/apps.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/config/urls.py",
+        "target": "django.urls",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/config/urls.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/config/wsgi.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/config/wsgi.py",
+        "target": "django.core.wsgi",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/config/wsgi.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/config/wsgi.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/config/settings.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/config/settings.py",
+        "target": "pathlib",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/config/settings.py",
+        "target": "dotenv",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/config/settings.py",
+        "target": "dotenv",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/config/settings.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/config/settings.py",
+        "target": "pathlib",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/migrations/0001_initial.py",
+        "target": "django.db",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/migrations/0001_initial.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/services/xml_builder.py",
+        "target": "lxml",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/services/xml_builder.py",
+        "target": "lxml",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/services/pubsub_publisher.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/services/pubsub_publisher.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/services/pubsub_publisher.py",
+        "target": "django.conf",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/services/pubsub_publisher.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/services/pubsub_publisher.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/services/pubsub_publisher.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/services/scheduler_job.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/services/scheduler_job.py",
+        "target": "django.conf",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/services/scheduler_job.py",
+        "target": "django.db",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/services/scheduler_job.py",
+        "target": "scheduler.models",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/services/scheduler_job.py",
+        "target": "scheduler.services.pubsub_publisher",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/services/scheduler_job.py",
+        "target": "scheduler.services.xml_builder",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/services/scheduler_job.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/services/scheduler_job.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/services/scheduler_job.py",
+        "target": "scheduler",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/management/commands/run_scheduler.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/management/commands/run_scheduler.py",
+        "target": "signal",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/management/commands/run_scheduler.py",
+        "target": "sys",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/management/commands/run_scheduler.py",
+        "target": "apscheduler.schedulers.blocking",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/management/commands/run_scheduler.py",
+        "target": "django.core.management.base",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/management/commands/run_scheduler.py",
+        "target": "django.conf",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/management/commands/run_scheduler.py",
+        "target": "scheduler.services.scheduler_job",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/management/commands/run_scheduler.py",
+        "target": "apscheduler",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/management/commands/run_scheduler.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/management/commands/run_scheduler.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/management/commands/run_scheduler.py",
+        "target": "scheduler",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/management/commands/run_scheduler.py",
+        "target": "signal",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/01-db-scheduler-pubsub/scheduler/management/commands/run_scheduler.py",
+        "target": "sys",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/models.py",
+        "target": "django.db",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/models.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/apps.py",
+        "target": "django.apps",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/apps.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/config/urls.py",
+        "target": "django.urls",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/config/urls.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/config/wsgi.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/config/wsgi.py",
+        "target": "django.core.wsgi",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/config/wsgi.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/config/wsgi.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/config/settings.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/config/settings.py",
+        "target": "pathlib",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/config/settings.py",
+        "target": "dotenv",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/config/settings.py",
+        "target": "dotenv",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/config/settings.py",
+        "target": "os",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/config/settings.py",
+        "target": "pathlib",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/migrations/0001_initial.py",
+        "target": "django.db",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/migrations/0001_initial.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/services/api_client.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/services/api_client.py",
+        "target": "requests",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/services/api_client.py",
+        "target": "django.conf",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/services/api_client.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/services/api_client.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/services/api_client.py",
+        "target": "requests",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/services/processor.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/services/processor.py",
+        "target": "django.conf",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/services/processor.py",
+        "target": "django.db",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/services/processor.py",
+        "target": "django.utils",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/services/processor.py",
+        "target": "status_updater.models",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/services/processor.py",
+        "target": "status_updater.services.api_client",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/services/processor.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/services/processor.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/services/processor.py",
+        "target": "status_updater",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/management/commands/process_re_status.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/management/commands/process_re_status.py",
+        "target": "sys",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/management/commands/process_re_status.py",
+        "target": "django.core.management.base",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/management/commands/process_re_status.py",
+        "target": "status_updater.services.processor",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/management/commands/process_re_status.py",
+        "target": "django",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/management/commands/process_re_status.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/management/commands/process_re_status.py",
+        "target": "status_updater",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/04-controlm-re-status-updater/status_updater/management/commands/process_re_status.py",
+        "target": "sys",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/ftp_client.py",
+        "target": "fnmatch",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/ftp_client.py",
+        "target": "io",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/ftp_client.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/ftp_client.py",
+        "target": "ftplib",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/ftp_client.py",
+        "target": "config",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/ftp_client.py",
+        "target": "config",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/ftp_client.py",
+        "target": "fnmatch",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/ftp_client.py",
+        "target": "ftplib",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/ftp_client.py",
+        "target": "io",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/ftp_client.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/xml_parser.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/xml_parser.py",
+        "target": "lxml",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/xml_parser.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/xml_parser.py",
+        "target": "lxml",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/oracle_repository.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/oracle_repository.py",
+        "target": "oracledb",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/oracle_repository.py",
+        "target": "config",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/oracle_repository.py",
+        "target": "config",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/oracle_repository.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/oracle_repository.py",
+        "target": "oracledb",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/processor.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/processor.py",
+        "target": "services.ftp_client",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/processor.py",
+        "target": "services.oracle_repository",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/processor.py",
+        "target": "services.xml_parser",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/processor.py",
+        "target": "logging",
+        "type": "depends_on"
+      },
+      {
+        "source": "services/06-ftp-orders-oracle/services/processor.py",
+        "target": "services",
+        "type": "depends_on"
+      }
+    ]
+  },
+  "buildTools": {
+    "declared": [],
+    "securityWarnings": [],
+    "technologyStack": []
+  },
+  "securityWarnings": [],
+  "technologyStack": []
+}

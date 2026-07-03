@@ -1,0 +1,69 @@
+<!-- ACI:BEGIN -->
+# Architecture: 02-pubsub-xml-ibmmq
+
+**Service path:** `services/02-pubsub-xml-ibmmq/arch`  
+**Repository:** sanjay-s-far/ACI-Testing-python-application  
+**Language:** docker  
+**Generated:** 2026-07-03T04:11:32.476515+00:00
+
+## Service Purpose
+
+This repository contains 70 files and uses Python with SQL methods for application testing.
+
+## Workflows
+
+- `health` → `route`
+- `health` → `jsonify`
+- `start_consumer` → `start`
+- `__init__` → `Config`
+- `_connect` → `CD`
+- `_connect` → `encode`
+- `_connect` → `SCO`
+- `_connect` → `QueueManager`
+- `_connect` → `connect_with_options`
+- `publish` → `_connect`
+
+## Layers
+
+- **Domain / Service** — business logic and orchestration
+- **Infrastructure** — persistence, messaging, and external integrations
+
+## REST APIs
+
+No REST endpoints detected.
+
+## Database
+
+**Tables referenced:** `processed_orders`
+**SQL artifacts:** 7 files/queries detected
+
+## Messaging
+
+**Brokers:** pubsub
+
+## Schedulers
+
+No schedulers detected.
+
+## Dependency Injection
+
+No dependency injection patterns detected.
+
+## Security
+
+- Environment secrets configured: DB_PASSWORD, DJANGO_SECRET_KEY, FTP_PASSWORD, IBM_MQ_PASSWORD, ORACLE_PASSWORD, TARGET_API_TOKEN
+
+## Technology Stack
+
+- **Service language:** docker
+- **Repository languages:** python, sql
+- **Package managers:** pip
+
+## Metrics
+
+- Modules: 6
+- Classes: 3
+- Methods: 10
+- API endpoints: 0
+- Average complexity: 2.1
+<!-- ACI:END -->
