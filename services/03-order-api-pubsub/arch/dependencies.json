@@ -3,7 +3,7 @@
   "kind": "aci.project.dependencies",
   "repository": "sanjay-s-far/ACI-Testing-python-application",
   "scannedCommit": "main",
-  "generatedAt": "2026-07-03T03:04:13.597723+00:00",
+  "generatedAt": "2026-07-03T04:11:32.483655+00:00",
   "project": {
     "name": "services/03-order-api-pubsub",
     "path": "services/03-order-api-pubsub",

@@ -1,13 +1,14 @@
 <!-- ACI:BEGIN -->
-# Architecture: sanjay-s-far/ACI-Testing-python-application
+# Architecture: 01-db-scheduler-pubsub
 
-**Project:** services/01-db-scheduler-pubsub  
+**Service path:** `services/01-db-scheduler-pubsub/arch`  
+**Repository:** sanjay-s-far/ACI-Testing-python-application  
 **Language:** docker  
-**Generated:** 2026-07-03T03:04:13.615991+00:00
+**Generated:** 2026-07-03T04:11:32.499513+00:00
 
 ## Service Purpose
 
-This repository contains 70 files and 58 methods written primarily in Python. The main programming language used is Python, with an additional use of SQL for database interactions.
+This repository contains 70 files and uses Python with SQL methods for application testing.
 
 ## Workflows
 
@@ -42,9 +43,7 @@ No REST endpoints detected.
 
 ## Schedulers
 
-- `services/06-ftp-orders-oracle/app.py`
-- `services/05-procedure-scheduler-ibmmq/proc_scheduler/management/commands/run_procedure_scheduler.py`
-- `services/01-db-scheduler-pubsub/scheduler/management/commands/run_scheduler.py`
+No schedulers detected.
 
 ## Dependency Injection
 
@@ -56,7 +55,8 @@ No dependency injection patterns detected.
 
 ## Technology Stack
 
-- **Languages:** python, sql
+- **Service language:** docker
+- **Repository languages:** python, sql
 - **Package managers:** pip
 
 ## Metrics

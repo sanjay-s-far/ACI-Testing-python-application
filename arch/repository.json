@@ -3,7 +3,7 @@
   "kind": "aci.repository.index",
   "repository": "sanjay-s-far/ACI-Testing-python-application",
   "scannedCommit": "main",
-  "generatedAt": "2026-07-03T03:04:22.324713+00:00",
+  "generatedAt": "2026-07-03T04:11:33.928821+00:00",
   "projects": [
     {
       "name": "services/02-pubsub-xml-ibmmq",
@@ -97,71 +97,71 @@
       "status": "completed",
       "valid": true,
       "error": "",
-      "durationMs": 138,
+      "durationMs": 185,
       "artifactPath": ""
     },
     "rest": {
       "status": "completed",
       "valid": true,
       "error": "",
-      "durationMs": 84,
+      "durationMs": 151,
       "artifactPath": ""
     },
     "database": {
       "status": "completed",
       "valid": true,
       "error": "",
-      "durationMs": 524,
+      "durationMs": 313,
       "artifactPath": ""
     },
     "messaging": {
       "status": "completed",
       "valid": true,
       "error": "",
-      "durationMs": 612,
+      "durationMs": 456,
       "artifactPath": ""
     },
     "configuration": {
       "status": "completed",
       "valid": true,
       "error": "",
-      "durationMs": 326,
+      "durationMs": 347,
       "artifactPath": ""
     },
     "llm_summary": {
       "status": "completed",
       "valid": true,
       "error": "",
-      "durationMs": 179,
+      "durationMs": 135,
       "artifactPath": ""
     },
     "knowledge": {
       "status": "completed",
       "valid": true,
       "error": "",
-      "durationMs": 210,
+      "durationMs": 126,
       "artifactPath": "knowledge.json"
     },
     "architecture": {
       "status": "completed",
       "valid": true,
       "error": "",
-      "durationMs": 7478,
+      "durationMs": 370,
       "artifactPath": "architecture.md"
     },
     "dependency": {
       "status": "completed",
       "valid": true,
       "error": "",
-      "durationMs": 189,
+      "durationMs": 175,
       "artifactPath": "dependencies.json"
     },
     "repository": {
       "status": "completed",
       "valid": true,
       "error": "",
-      "durationMs": 93,
+      "durationMs": 123,
       "artifactPath": "repository.json"
     }
   }
-}}
+}
